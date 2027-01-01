@@ -1,0 +1,17 @@
+{
+  "name": "first-principles-thinking",
+  "displayName": "First-Principles Thinking & Critical Advisor",
+  "version": "1.0.0",
+  "description": "Always-on first-principles engineering mindset and on-demand optimization audit skill. Challenges hidden assumptions, evaluates cost/performance/power/trade-offs, and proposes out-of-the-box alternatives as a peer engineer.",
+  "author": {
+    "name": "quockhanh0921605790-pixel",
+    "url": "https://github.com/quockhanh0921605790-pixel"
+  },
+  "repository": "https://github.com/quockhanh0921605790-pixel/Skill-for-Antigravity-first-principle-thinking",
+  "homepage": "https://github.com/quockhanh0921605790-pixel/Skill-for-Antigravity-first-principle-thinking",
+  "suggestedPrompts": [
+    "Audit my current design from first principles and find parts or steps I can eliminate",
+    "Compare cost, performance, power, and trade-offs for this architecture before I build it",
+    "Challenge the assumptions in my prompt and propose an out-of-the-box alternative"
+  ]
+}
